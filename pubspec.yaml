@@ -1,0 +1,15 @@
+name: cli_task_manager
+description: An advanced terminal task manager with persistence, filtering, priority queues, and rich CLI output.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  args: ^2.4.2
+  uuid: ^4.3.3
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
